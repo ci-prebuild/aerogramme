@@ -1,7 +1,7 @@
 name: Release
 
 env:
-  PKG_VERSION: "2026.07.28"
+  PKG_VERSION: "2026.12.02"
   PKG_REPO: "https://git.deuxfleurs.fr/Deuxfleurs/aerogramme.git"
   PKG_REF: "891c74d683da3527dc8ae12c8fdf9d48a7bffa03"
   # Preview mode: Publishes the build output as a CI artifact instead of creating
